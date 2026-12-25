@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume constructor</title>
+
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div id="logo">
+        <h1 id="logo_title">Resume<span>constructor</span></h1>
+      </div>
+      <div id="creator">
+        <div id="creator_info">
+          <img id="creator_img" src="./img/creator.png" alt="creator_photo" />
+          <h6 id="creator_name">Anshuman Gaik...</h6>
+        </div>
+        <a
+          target="_blank"
+          href="https://www.linkedin.com/in/anshuman-gaikwad-05a692306/"
+          ><i class="fa-brands fa-linkedin"></i></i
+        ></a>
+        <a target="_blank" href="https://github.com/anshumanGaikwad14"><i class="fa-brands fa-github"></i></a>
+      </div>
+    </header>
+
+    <main>
+      <div id="resume_container">
+        <!-- <div class="resume_title">
+            <h1>Resume section</h1>
+            <p>We believe is better creations</p>
+            <hr>
+        </div> -->
+
+        <!-- <div id="resume_info">
+            <div id="resume_info_user">
+                <h1 id="resume_info_name">Anshuman's resume</h1>
+                <a id="resume_info_mail" href="mailto:gaanshuman14@gmail.com">gaanshuman14@gmail.com</a>
+            </div>
+            <div id="resume_info_btn">
+                <button id="delete_btn">Delete</button>
+                <button id="open_btn">Open <span><i id="open_icon" class="fa-solid fa-arrow-up-right-from-square"></i></span></button>
+            </div>
+        </div> -->
+
+        <div id="resume_not">
+            <i id="resume_not_icon" class="fa-solid fa-ban"></i>
+            <p id="resume_not_text" >No resumes created yet</p>
+        </div>
+      </div>
+
+      <div id="form_container">
+        <div id="title">
+          <h1>Resume creation</h1>
+          <p>Fill the information wisely to create a resume</p>
+        </div>
+        <hr />
+
+        <form id="myform" novalidate>
+          <div id="name">
+            <div id="name_first">
+              <label for="firstName">First name *</label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="First name"
+                required
+              />
+              <small class="error"></small>
+            </div>
+            <div id="name_last">
+              <label for="lastName">Last name *</label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="Last name"
+                required
+              />
+              <small class="error"></small>
+            </div>
+          </div>
+
+          <div id="email">
+            <label for="emailAddress">Email address *</label>
+            <input
+              type="email"
+              id="emailAddress"
+              name="email"
+              placeholder="Email address"
+              required
+            />
+            <small class="error"></small>
+          </div>
+
+          <div id="phone">
+            <label for="phoneNumber">Phone number</label>
+            <input
+              type="tel"
+              id="phoneNumber"
+              name="phone"
+              minlength="10"
+              maxlength="10"
+              placeholder="Phone number"
+            />
+            <small class="error"></small>
+          </div>
+
+          <div id="address">
+            <label for="address_location">Location</label>
+            <input
+              type="text"
+              id="address_location"
+              name="address"
+              placeholder="City, State, Country"
+            />
+          </div>
+
+          <div id="professional_title">
+            <label for="jobTitle">Professional title</label>
+            <input
+              type="text"
+              id="jobTitle"
+              name="jobTitle"
+              placeholder="Professional title"
+            />
+          </div>
+
+          <div id="linkedin">
+            <label for="linkedInUrl">Linkedin URL</label>
+            <input
+              type="url"
+              id="linkedInUrl"
+              name="linkedIn"
+              placeholder="https://linkedin.com/in/username"
+            />
+            <small class="error"></small>
+          </div>
+
+          <div id="github">
+            <label for="githubUrl">Github URL</label>
+            <input
+              type="url"
+              id="githubUrl"
+              name="github"
+              placeholder="https://github.com/username"
+            />
+            <small class="error"></small>
+          </div>
+
+          <div id="portfolio">
+            <label for="portfolioUrl">Portfolio / Website</label>
+            <input
+              type="url"
+              id="portfolioUrl"
+              name="portfolio"
+              placeholder="https://example.com"
+            />
+            <small class="error"></small>
+          </div>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+      
+    </main>
+  </body>
+  <script src="./script.js"></script>
+</html>
